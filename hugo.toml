@@ -10,8 +10,14 @@ theme = 'revuo-xmr'
 changefreq = "weekly"
 priority = 0.5
 
-[imaging]
-quality = 50
+[imaging.jpeg]
+quality = 75
+[imaging.webp]
+quality = 75
+[imaging.avif]
+quality = 75
+[imaging.png]
+quality = 75
 
 [params]
 description = 'Weekly and Quarterly Monero Newsletter'
